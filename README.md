@@ -30,6 +30,6 @@ public class Davi {
 <img src="titulo-v.svg" width="100%" alt="V · Contato" />
 <p>
   <a href="https://github.com/CloudNine-dav"><img src="contato-github.svg" width="49%" alt="GitHub @CloudNine-dav" /></a>
-  <a href="https://instagram.com"><img src="contato-instagram.svg" width="49%" alt="Instagram @davisoares8283" /></a>
+  <a href="https://instagram.com"><img src="contato-instagram.svg" width="49%" alt="Instagram " /></a>
 </p>
 <img src="rodape.svg" width="100%" alt="CloudNine" />
